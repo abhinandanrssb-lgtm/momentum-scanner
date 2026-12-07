@@ -1,23 +1,71 @@
 Date,Stock,Company,Sector,Close Price,Daily Gain %,Week Gain %,Volume Spike (x avg),RSI (14d),52W High,52W Low,Dist from 52W High %,Sector Weekly Gain %,Market Cap,P/E Ratio,Revenue (Cr),Revenue QoQ %,Revenue YoY %,Net Profit (Cr),Profit QoQ %,Profit YoY %,Operating Profit (Cr),EBITDA Margin %,EPS,EPS Growth YoY %,Operating CF (Cr),Debt to Equity,ROE %,ROCE %,Growth Flags,News (Last 2 Days)
-2026-12-07,HGINFRA.NS,H.G.INFRA ENGINEERING LTD,Industrials,431.65,9.22,9.46,16.75,65.6,431.65,377.65,0.0,-3.01,28121335808,13.14,973.59,-11.54,7.64,79.11,275.27,51.62,273.39,28.08,N/A,N/A,N/A,1.52,6.68,5.58,Profit +51.62% YoY | Profit +275.27% QoQ | EBITDA Margin 28.08%,No recent news
-2026-12-07,TATAELXSI.NS,TATA ELXSI LIMITED,Technology,4060.0,6.56,3.96,2.44,68.2,4060.0,2996.0,0.0,1.63,252968878080,37.74,1055.66,3.38,,170.3,-0.18,,266.32,25.23,N/A,N/A,N/A,0.05,23.87,14.49,EBITDA Margin 25.23% | ROE 23.87%,"JSW Motors launches Combat SUV: Check price, pre-booking details, features, ADAS safety and more
-JSW Motors ropes in 50-plus global partners for first plug-in hybrid SUV, India debut next month
-JSW Motors partners with Amazon Web Services to host connected-car data
-Announcement under Regulation 30 (LODR)-Newspaper Publication
-Get multiple analysts' prediction on Tata Elxsi"
-2026-12-07,KPITTECH.NS,KPIT TECHNOLOGIES LIMITED,Technology,544.4,6.45,2.75,2.56,53.8,558.05,471.0,-2.45,1.63,148200505344,27.92,1690.97,0.95,6.5,120.61,2.93,-28.67,258.93,15.31,N/A,N/A,N/A,0.21,15.33,8.57,—,"India's stock market volatility since last Diwali saw 60 stocks lose up to 96%
+2026-12-07,BBOX.NS,BLACK BOX LIMITED,Technology,1046.65,15.02,19.1,6.86,68.2,1046.65,789.3,0.0,2.99,185884213248,75.41,1936.3,12.67,22.2,72.68,29.97,30.6,178.35,9.21,N/A,N/A,N/A,1.1,20.94,7.16,Profit +30.6% YoY | Profit +29.97% QoQ | ROE 20.94%,No recent news
+2026-12-07,INTELLECT.NS,INTELLECT DESIGN ARENA,Technology,589.7,11.17,4.16,11.22,61.1,646.4,504.55,-8.77,2.99,82972925952,23.58,846.73,0.18,,104.12,2.01,,197.46,23.32,N/A,N/A,N/A,0.03,11.12,5.57,—,"Dividend alert! Last day to buy Bharti Airtel, Hero MotoCorp, among 43 stocks for dividend payout worth Rs 1,127
+Which stocks did Ashish Kacholia, Mukul Agrawal, other ace investors sell in Q1?
+Bonus, dividends and stock splits: Bharti Airtel, Hero MotoCorp among 88 stocks turning ex-date this week. Do you own any?
+Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation
+Get multiple analysts' prediction on Intellect Design"
+2026-12-07,ZAGGLE.NS,ZAGGLE PREPA OCEAN SER L,Technology,173.74,9.67,6.55,8.31,63.8,173.74,149.09,0.0,2.99,23382093824,19.54,579.86,37.0,34.16,24.47,39.55,-30.06,49.3,8.5,N/A,N/A,N/A,0.02,8.6,27.17,Revenue +34.16% YoY | Revenue +37.0% QoQ | Profit +39.55% QoQ,No recent news
+2026-12-07,KPITTECH.NS,KPIT TECHNOLOGIES LIMITED,Technology,547.9,7.14,3.41,9.72,55.2,558.05,471.0,-1.82,2.99,149153300480,28.1,1690.97,0.95,6.5,120.61,2.93,-28.67,258.93,15.31,N/A,N/A,N/A,0.21,15.33,8.57,—,"India's stock market volatility since last Diwali saw 60 stocks lose up to 96%
 Quant Small Cap Fund exits ICICI Bank and 5 others, reduce stake in Zydus Wellness and 5 more in September
 Announcement under Regulation 30 (LODR)-Newspaper Publication
 Get multiple analysts' prediction on KPIT Tech"
-2026-12-07,OSWALPUMPS.NS,OSWAL PUMPS LIMITED,Industrials,233.0,6.29,7.43,5.46,54.7,264.6,202.05,-11.94,-3.01,26563141632,9.3,506.3,6.91,-6.18,38.16,-29.51,-60.86,62.84,12.41,N/A,N/A,55.31,0.31,16.81,10.15,—,"Mood decides prices for a season. Policy decides the structure for a decade: 5 stocks from the water management space
+2026-12-07,TATAELXSI.NS,TATA ELXSI LIMITED,Technology,4071.0,6.85,4.25,8.57,68.6,4071.0,2996.0,0.0,2.99,253654253568,37.85,1055.66,3.38,,170.3,-0.18,,266.32,25.23,N/A,N/A,N/A,0.05,23.87,14.49,EBITDA Margin 25.23% | ROE 23.87%,"Two Trades for Today: 2 large-cap IT companies, one for a 4.8% upmove, and the other for an almost 6% gain
+JSW Motors launches Combat SUV: Check price, pre-booking details, features, ADAS safety and more
+JSW Motors ropes in 50-plus global partners for first plug-in hybrid SUV, India debut next month
+Announcement under Regulation 30 (LODR)-Newspaper Publication
+Get multiple analysts' prediction on Tata Elxsi"
+2026-12-07,SWANCORP.NS,SWAN CORP LIMITED,Industrials,256.11,6.84,11.7,5.78,74.0,274.65,226.43,-6.75,-2.14,80279437312,10.22,1045.89,3.17,-8.12,506.96,1713.72,13388.47,71.06,6.79,N/A,N/A,N/A,0.22,8.56,-1.64,Profit +13388.47% YoY | Profit +1713.72% QoQ,No recent news
+2026-12-07,JUBLPHARMA.NS,JUBILANT PHARMOVA LTD,Healthcare,1015.55,6.66,7.92,2.07,66.2,1015.55,916.35,0.0,2.1,160850083840,61.33,2360.2,6.26,25.62,31.2,-44.78,-69.68,254.9,10.8,N/A,N/A,N/A,0.6,3.82,2.56,Revenue +25.62% YoY,"Stocks in news: Tata Motors PV, Eicher Motors, Belrise Industries and Patanjali Foods
+Jubilant Pharmova block deal: Quant Mutual Fund offloads Rs 190 crore stake amid Rs 800 crore fundraising plan; Abakkus buys 11 lakh shares
+Intimation Regarding Cancellation Of Analyst/Investor Meet Scheduled To Be Held On December 03, 2026, At 11:00 AM (IST)
+Unlock Stock Score, Analyst' Ratings & Recommendations
+Get multiple analysts' prediction on Jubilant Life"
+2026-12-07,COHANCE.NS,COHANCE LIFESCIENCES LTD,Healthcare,549.35,6.55,11.53,1.9,79.2,549.35,433.55,0.0,2.1,210193907712,461.64,476.65,12.88,-14.21,15.22,163.1,-79.45,47.79,10.03,N/A,N/A,N/A,0.11,-0.14,0.38,Profit +163.1% QoQ,No recent news
+2026-12-07,RBA.NS,RESTAURANT BRAND ASIA LTD,Consumer Cyclical,96.12,6.37,9.66,4.77,62.8,96.12,86.34,0.0,0.0,68459319296,N/A,844.85,2.7,,-19.57,30.95,,132.06,15.63,N/A,N/A,N/A,1.18,-12.5,0.01,Profit +30.95% QoQ,No recent news
+2026-12-07,KARURVYSYA.NS,KARUR VYSYA BANK LTD,Financial Services,348.0,6.26,-1.0,1.73,30.9,393.5,327.5,-11.56,-0.81,336400220160,11.38,1932.18,3.63,26.57,787.69,4.23,51.06,N/A,N/A,N/A,N/A,N/A,N/A,20.99,2.11,Revenue +26.57% YoY | Profit +51.06% YoY | ROE 20.99%,"Two Trades for Today: A top consumer electricals maker for a 6.35% rise, a mid-cap private bank for a gain of 6%
+Stock Radar: Karur Vysya Bank stock retreats from October highs; took support above 50-DMA; time to buy?
+Diwali 2026: Will banking stocks shine in Samvat 2083? Analysts list top picks
+Get multiple analysts' prediction on Karur Vysya Bank"
+2026-12-07,WEBELSOLAR.NS,WEBSOL ENERGY SYSTEM LTD,Technology,72.68,5.85,16.12,4.36,62.9,72.86,60.47,-0.25,2.99,31555000320,9.19,361.02,-3.11,,80.21,3.11,,132.45,36.69,N/A,N/A,N/A,0.02,59.49,31.49,EBITDA Margin 36.69% | ROE 59.49%,"Websol Energy Q2 Results: PAT jumps 73% YoY to Rs 80 crore; revenue more than doubles to Rs 361 crore
+Announcement under Regulation 30 (LODR)-Acquisition
+Disclosures under Reg. 31(1) and 31(2) of SEBI (SAST) Regulations, 2011.
+Unlock Stock Score, Analyst' Ratings & Recommendations
+Motilal Oswal Nifty Microcap 250 Index Direct-G"
+2026-12-07,JYOTICNC.NS,JYOTI CNC AUTOMATION LTD,Industrials,1183.5,5.74,8.32,3.06,68.2,1183.5,890.8,0.0,-2.14,269155237888,87.21,602.01,18.4,18.53,72.58,27.02,-15.11,133.61,22.19,N/A,N/A,N/A,0.44,15.56,8.54,Revenue +18.4% QoQ | Profit +27.02% QoQ,"Two Trades for Today: A top CNC machine maker for a 5.85% upmove, a mid-cap specialty chemicals stock for gain of about 6%
+Ahead of Market: 10 things that will decide stock market action on Tuesday
+Jyoti CNC shares crash 16% as France probes subsidiary, seizes bank accounts
+Risk-on trade back? Smallcap stocks rally up to 28% in 2026, but market breadth stays weak
+Get multiple analysts' prediction on Jyoti CNC Automation"
+2026-12-07,PCBL.NS,PCBL CHEMICAL LIMITED,Basic Materials,274.65,5.74,6.02,5.19,47.8,326.9,259.05,-15.98,-0.11,108064497664,39.86,2474.45,0.04,17.05,74.17,-52.14,-21.14,310.21,12.54,N/A,N/A,N/A,1.25,6.82,3.52,—,No recent news
+2026-12-07,ANTHEM.NS,ANTHEM BIOSCIENCES LTD,Healthcare,1101.6,5.68,7.93,2.39,84.3,1101.6,800.75,0.0,2.1,620782485504,101.81,594.03,42.04,8.0,211.46,76.31,21.93,330.39,55.62,N/A,N/A,N/A,0.01,20.35,12.9,Revenue +42.04% QoQ | Profit +76.31% QoQ | EBITDA Margin 55.62% | ROE 20.35%,"Jefferies lists 6 factors that will shape CRDMO winners; Divi’s Labs, Sai Life, Laurus, Anthem among stocks to watch
+Anthem Biosciences block deal: Portsmouth Technologies sells 30 lakh shares worth Rs 250 crore
+Get multiple analysts' prediction on Anthem Biosciences"
+2026-12-07,OSWALPUMPS.NS,OSWAL PUMPS LIMITED,Industrials,231.59,5.64,6.78,6.96,53.6,264.6,202.05,-12.48,-2.14,26402394112,9.24,506.3,6.91,-6.18,38.16,-29.51,-60.86,62.84,12.41,N/A,N/A,55.31,0.31,16.81,10.15,—,"Mood decides prices for a season. Policy decides the structure for a decade: 5 stocks from the water management space
 India's stock market volatility since last Diwali saw 60 stocks lose up to 96%
 Bears control sentiment. Structural changes control growth. 5 stocks from the water management space
 Announcement under Regulation 30 (LODR)-Press Release / Media Release
 Unlock Stock Score, Analyst' Ratings & Recommendations"
-2026-12-07,REDINGTON.NS,REDINGTON LIMITED,Technology,329.1,6.09,0.78,1.86,43.6,406.5,310.2,-19.04,1.63,257438302208,14.42,42946.91,22.98,65.49,541.32,11.39,96.65,893.63,2.08,N/A,N/A,N/A,0.58,15.55,4.8,Revenue +65.49% YoY | Revenue +22.98% QoQ | Profit +96.65% YoY,"Redington could gain as memory shortage reshapes ICT distribution; brokerage sees 20% upside
-Weekly Top Picks: These stocks scored 10 on 10 on Stock Reports Plus
-Apple Event 2026 impact: Redington shares jump 5% after Apple unveils first-ever foldable iPhone
-Announcement under Regulation 30 (LODR)-Press Release / Media Release
-Get multiple analysts' prediction on Redington"
-2026-12-07,PDSL.NS,PDS LIMITED,Industrials,492.1,5.75,2.95,1.52,73.5,492.1,325.24,0.0,-3.01,69497659392,53.84,4432.48,28.71,47.78,42.39,125.09,226.28,164.78,3.72,N/A,N/A,N/A,0.62,11.41,4.34,Revenue +47.78% YoY | Revenue +28.71% QoQ | Profit +226.28% YoY | Profit +125.09% QoQ,No recent news
-2026-12-07,LTM.NS,LTM LIMITED,Technology,4504.0,5.71,2.85,1.95,64.0,4504.0,3892.1,0.0,1.63,1335422353408,26.44,11807.6,1.72,,1397.9,-4.66,,2005.4,16.98,N/A,N/A,666.0,0.09,21.04,12.47,ROE 21.04%,No recent news
+2026-12-07,SONATSOFTW.NS,SONATA SOFTWARE LTD,Technology,234.17,5.49,3.34,1.94,42.7,257.13,221.98,-8.93,2.99,64816959488,14.07,2445.2,-25.43,15.38,116.4,7.67,-3.15,201.82,8.25,N/A,N/A,N/A,0.33,24.34,7.2,ROE 24.34%,"Ashish Kacholia, Vijay Kedia beat Nifty in Q1, portfolios swell up to 40%
+Sonata Software shares rally 10% as Q4 net profit rises 21% despite revenue contraction; firm announces dividend
+Ahead of Market: 10 things that will decide stock market action on Friday
+Unlock Stock Score, Analyst' Ratings & Recommendations
+Get multiple analysts' prediction on Sonata Software"
+2026-12-07,DIXON.NS,DIXON TECHNO (INDIA) LTD,Technology,13477.0,5.41,3.28,2.03,57.2,13477.0,11000.0,0.0,2.99,824395956224,47.04,21793.64,40.17,69.79,343.66,-48.2,52.76,668.36,3.07,N/A,N/A,693.29,0.18,30.62,3.77,Revenue +69.79% YoY | Revenue +40.17% QoQ | Profit +52.76% YoY | ROE 30.62%,No recent news
+2026-12-07,TECHM.NS,TECH MAHINDRA LIMITED,Technology,963.05,5.38,1.32,2.41,63.5,963.05,729.47,0.0,2.99,1798086590464,15.48,16180.2,2.98,21.19,1585.6,8.22,39.01,2871.1,17.74,N/A,N/A,N/A,0.07,19.19,11.42,Profit +39.01% YoY,"Tech Mahindra sets up forward-deployed engineering unit with over 2,000 AI engineers
+Stocks in news: Tata Group, HDFC Bank, Tech Mahindra, RBL Bank, Delta Corp and NCC
+Did Tech Mahindra shares really crash 50% in a day? Here’s why the fall is just optical after 1:1 bonus issue
+Announcement under Regulation 30 (LODR)-Investor Presentation
+Get multiple analysts' prediction on Tech Mahindra"
+2026-12-07,NEWGEN.NS,NEWGEN SOFTWARE TECH LTD,Technology,431.85,5.14,4.16,2.79,49.0,493.9,410.75,-12.56,2.99,60959731712,24.76,422.24,18.38,31.68,86.88,38.3,74.74,120.48,28.53,N/A,N/A,N/A,0.02,N/A,N/A,Revenue +31.68% YoY | Revenue +18.38% QoQ | Profit +74.74% YoY | Profit +38.3% QoQ | EBITDA Margin 28.53%,"These large-, mid- and small-cap stocks have upside potential of more than 20% in 1 year, according to analysts
+Q1 results today: Jio Financial, Wipro, Polycab India, BHEL among 41 companies to report earnings
+Ahead of Market: 10 things that will decide stock market action on Wednesday
+Dividends and stock splits: TCS, Dabur, MRF among nearly 100 stocks turning ex-date this week. Do you own any?
+Unlock Stock Score, Analyst' Ratings & Recommendations"
+2026-12-07,PDSL.NS,PDS LIMITED,Industrials,489.05,5.09,2.31,2.41,73.0,489.05,325.24,0.0,-2.14,69066915840,53.51,4432.48,28.71,47.78,42.39,125.09,226.28,164.78,3.72,N/A,N/A,N/A,0.62,11.41,4.34,Revenue +47.78% YoY | Revenue +28.71% QoQ | Profit +226.28% YoY | Profit +125.09% QoQ,No recent news
+2026-12-07,HCLTECH.NS,HCL TECHNOLOGIES LTD,Technology,1512.0,5.09,5.38,1.94,64.7,1512.0,1166.52,0.0,2.99,4092417802240,22.37,35620.0,3.01,88.26,5132.0,10.99,,7673.0,21.54,N/A,N/A,N/A,0.08,24.65,13.13,Revenue +88.26% YoY | ROE 24.65%,"Rupee rebound is bad news for IT stocks. Jefferies sees rerating potential only for Infosys, Sagility
+Why did market rise today? Sensex ends 390 pts higher, Nifty above 25,850. 5 factors behind Rs 3 lakh crore gain
+TCS, Infosys, Wipro, other IT stocks gain up to 5%. What’s driving the rally?
+Release - 'Hclfoundation And NIUA Join Hands To Strengthen Urban Water Resilience'
+Get multiple analysts' prediction on HCL Tech"
+2026-12-07,BECTORFOOD.NS,MRS BECTORS FOOD SPE LTD,Consumer Defensive,234.74,5.02,2.6,2.2,60.0,234.74,181.59,0.0,-0.02,72062976000,45.76,630.53,14.9,14.35,45.74,17.99,25.28,91.76,14.55,N/A,N/A,N/A,0.15,12.4,6.61,—,No recent news
