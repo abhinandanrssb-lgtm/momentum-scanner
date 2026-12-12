@@ -1,18 +1,258 @@
 Date,Stock,Company,Sector,Close Price,Daily Gain %,Week Gain %,Volume Spike (x avg),RSI (14d),52W High,52W Low,Dist from 52W High %,Sector Weekly Gain %,Market Cap,P/E Ratio,Revenue (Cr),Revenue QoQ %,Revenue YoY %,Net Profit (Cr),Profit QoQ %,Profit YoY %,Operating Profit (Cr),EBITDA Margin %,EPS,EPS Growth YoY %,Operating CF (Cr),Debt to Equity,ROE %,ROCE %,Growth Flags,News (Last 2 Days)
-2026-12-11,BANCOINDIA.NS,BANCO PRODUCTS (I) LTD,Consumer Cyclical,798.1,14.74,13.58,16.19,73.9,798.1,558.4,0.0,0.0,114158059520,22.03,661.59,0.89,17.36,165.37,35.13,19.06,268.31,40.56,N/A,N/A,N/A,0.28,29.8,12.88,Profit +35.13% QoQ | EBITDA Margin 40.56% | ROE 29.8%,No recent news
-2026-12-11,SWIGGY.NS,SWIGGY LIMITED,Consumer Cyclical,217.23,12.67,22.48,5.91,72.5,234.3,174.7,-7.29,0.0,569761988608,N/A,3443.0,15.73,66.81,-922.0,-16.56,22.97,-560.0,-16.26,N/A,N/A,N/A,0.15,-26.73,-12.53,Revenue +66.81% YoY | Revenue +15.73% QoQ,No recent news
-2026-12-11,DBREALTY.NS,VALOR ESTATE LIMITED,Real Estate,84.89,9.07,6.29,6.08,54.6,90.91,75.62,-6.62,0.0,46044909568,176.85,83.06,60.54,20.32,8.46,776.32,-15.89,35.95,43.28,N/A,N/A,N/A,0.24,0.26,3.59,Revenue +60.54% QoQ | Profit +776.32% QoQ | EBITDA Margin 43.28%,No recent news
-2026-12-11,CRAFTSMAN.NS,CRAFTSMAN AUTOMATION LTD,Consumer Cyclical,13606.0,6.81,11.85,4.55,84.3,13606.0,10271.0,0.0,0.0,355857203200,63.48,1772.17,31.24,61.79,153.18,1.75,68.59,412.14,23.26,N/A,N/A,N/A,0.71,12.35,6.0,Revenue +61.79% YoY | Revenue +31.24% QoQ | Profit +68.59% YoY,"Time to pick the right business, hold it longer: 5 stocks from the auto ancillary space with upside potential of up to 20%
+2026-12-11,SHRIPISTON.NS,SPR AUTO TECHNOLOGIES LTD,Consumer Cyclical,,,,3.43,,4629.9,4064.1,,0.0,200857206784,32.97,879.7,16.95,116.73,158.5,9.76,18.55,300.3,34.14,N/A,N/A,N/A,0.31,16.86,9.37,Revenue +116.73% YoY | Revenue +16.95% QoQ | EBITDA Margin 34.14%,No recent news
+2026-12-11,SAPPHIRE.NS,SAPPHIRE FOODS INDIA LTD,Consumer Cyclical,,,,5.04,,220.07,192.22,,0.0,67697876992,N/A,398.05,1.18,11.92,-1.5,-110.65,16.85,133.86,33.63,N/A,N/A,N/A,1.08,-0.35,2.33,EBITDA Margin 33.63%,"Two Trades for Today: A PSU bank for a gain of 6.4%, a mid-cap QSR stock for an upmove of close to 7%
+CCI clears five major deals across food, energy, fintech and telecom sectors
+Sapphire Foods India Limited Has Informed The Exchange About Pendency Of Litigation(S)/Dispute(S) Or The Outcome Impacting The Company
+Unlock Stock Score, Analyst' Ratings & Recommendations
+Get multiple analysts' prediction on Sapphire Foods"
+2026-12-11,PFIZER.NS,PFIZER LTD,Healthcare,,,,9.3,,4053.5,3612.3,,1.29,173269532672,22.75,297.27,23.81,30.41,313.25,53.2,65.72,308.53,103.79,N/A,N/A,N/A,0.04,20.88,11.56,Revenue +30.41% YoY | Revenue +23.81% QoQ | Profit +65.72% YoY | Profit +53.2% QoQ | EBITDA Margin 103.79% | ROE 20.88%,"In New York, the former Pfizer headquarters at 219 East 42nd Street is being turned into a residential complex with around 660 apartments as Manhattan reimagines its ageing office towers
+Unlock Stock Score, Analyst' Ratings & Recommendations
+Get multiple analysts' prediction on Pfizer"
+2026-12-11,JSWENERGY.NS,JSW ENERGY LIMITED,Utilities,,,,3.44,,524.95,448.55,,0.0,905049604096,38.6,1809.75,18.24,,1056.37,124.3,,3905.97,215.83,N/A,N/A,N/A,2.07,7.78,3.67,Revenue +18.24% QoQ | Profit +124.3% QoQ | EBITDA Margin 215.83%,"GQG Partners pares 1% stake in JSW Energy for Rs 713 crore
+5 stocks with consistent score improvement and upside potential of up to 33% in 1 year, according to analysts
+5 stocks with consistent score improvement and upside potential of up to 27% in 1 year, according to analysts
+Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation
+Get multiple analysts' prediction on JSW Energy"
+2026-12-11,TMPV.NS,TATA MOTORS PASS VEH LTD,Consumer Cyclical,,,,1.8,,299.25,252.55,,0.0,982083895296,N/A,65022.0,7.93,35.62,-5531.0,-813.68,14.19,6217.0,9.56,N/A,N/A,N/A,0.78,-1.88,1.39,Revenue +35.62% YoY,No recent news
+2026-12-11,RAILTEL.NS,RAILTEL CORP OF IND LTD,Communication Services,,,,3.39,,258.27,222.4,,0.0,78270455808,23.25,893.76,29.68,61.57,68.56,4.23,3.72,178.92,20.02,N/A,N/A,N/A,0.03,15.14,5.34,Revenue +61.57% YoY | Revenue +29.68% QoQ,No recent news
+2026-12-11,NEOGEN.NS,NEOGEN CHEMICALS LIMITED,Basic Materials,,,,1.63,,3071.1,2095.4,,-1.35,86371983360,192.57,163.45,22.87,46.53,8.23,-51.9,144.21,49.29,30.16,N/A,N/A,N/A,1.04,3.4,2.73,Revenue +46.53% YoY | Revenue +22.87% QoQ | Profit +144.21% YoY | EBITDA Margin 30.16%,"Stock picks of the week: 5 stocks with consistent score improvement and return potential of 13 to 45% in 1 year
+Stock picks of the week: 5 stocks with consistent score improvement and upside potential of up to 31%
+Buy Neogen Chemicals, target price Rs 2,076: HDFC Securities
+Voting Results Of Postal Ballot And Scrutinizer''s Report
+Unlock Stock Score, Analyst' Ratings & Recommendations"
+2026-12-11,SUNDRMFAST.NS,SUNDRAM FASTENERS LTD,Consumer Cyclical,,,,2.65,,1165.38,1000.6,,0.0,224627228672,35.51,804.92,6.76,,172.18,2.25,,307.86,38.25,N/A,N/A,N/A,0.19,14.65,8.56,EBITDA Margin 38.25%,"Auto sales growth to cool post-festive season, says Monarch; bets on Minda Corp, RK Forgings and Sundram Fasteners
+Unlock Stock Score, Analyst' Ratings & Recommendations
+Get multiple analysts' prediction on Sundram Fasteners"
+2026-12-11,ABLBL.NS,ADITYA BIRLA LIFES BRAN L,Consumer Cyclical,,,,1.68,,81.67,69.68,,0.0,94425972736,47.69,957.82,20.2,39.15,53.05,82.8,120.49,390.14,40.73,N/A,N/A,N/A,2.46,14.99,4.23,Revenue +39.15% YoY | Revenue +20.2% QoQ | Profit +120.49% YoY | Profit +82.8% QoQ | EBITDA Margin 40.73%,No recent news
+2026-12-11,KEC.NS,KEC INTL. LIMITED,Industrials,,,,2.83,,362.45,283.75,,-0.52,82868060160,19.6,4301.8,12.65,-9.56,29.74,-59.05,-81.5,284.55,6.61,N/A,N/A,N/A,1.04,7.2,3.1,—,No recent news
+2026-12-11,JPPOWER.NS,JAIPRAKASH POWER VEN. LTD,Utilities,,,,1.58,,15.43,12.67,,0.0,86353584128,22.91,788.11,-10.71,,33.34,-92.89,,723.76,91.83,N/A,N/A,N/A,0.23,3.79,4.27,EBITDA Margin 91.83%,"Ahead of Market: 10 things that will decide stock market action on Thursday
+Ahead of Market: 10 things that will decide stock market action on Friday
+Nippon India Nifty Smallcap 250 Index Direct-G"
+2026-12-11,JMFINANCIL.NS,JM FINANCIAL LIMITED,Financial Services,,,,2.14,,119.6,104.63,,0.68,105289678848,10.39,813.11,-15.7,-24.35,239.41,-17.99,-47.24,N/A,N/A,N/A,N/A,N/A,0.99,9.58,4.28,—,"Rs 100 crore boost for Swiggy: 4 reasons why exiting 10 cities could prove beneficial for QC giant
+Infosys, TCS, other IT stocks fall up to 2% as H-1B minimum salary hike offsets rising AI worries. What to expect?
+Jio's profits could double in three years. Is Dalal Street underestimating its cash generating power?
+Announcement under Regulation 30 (LODR)-Newspaper Publication
+Get multiple analysts' prediction on JM Financial"
+2026-12-11,DBREALTY.NS,VALOR ESTATE LIMITED,Real Estate,,,,6.08,,90.91,75.62,,0.0,46104576000,177.08,83.06,60.54,20.32,8.46,776.32,-15.89,35.95,43.28,N/A,N/A,N/A,0.24,0.26,3.59,Revenue +60.54% QoQ | Profit +776.32% QoQ | EBITDA Margin 43.28%,No recent news
+2026-12-11,POLYMED.NS,POLY MEDICURE LIMITED,Healthcare,,,,1.65,,1693.1,1443.5,,1.29,156603465728,49.47,173.63,24.24,27.99,95.13,10.58,3.59,158.09,91.05,N/A,N/A,N/A,0.12,10.14,5.62,Revenue +27.99% YoY | Revenue +24.24% QoQ | EBITDA Margin 91.05%,"Integris Medtech IPO: Should investors bet on its growth prospects?
+5 stocks with consistent score improvement and upside potential of up to 29 % in 1 year, according to analysts
+Get multiple analysts' prediction on Poly Medicure"
+2026-12-11,CHOICEIN.NS,CHOICE INTERNATIONAL LTD,Financial Services,,,,2.2,,772.9,686.65,,0.68,171481956352,64.81,112.14,19.29,45.22,67.02,21.2,21.4,130.63,116.48,N/A,N/A,N/A,0.62,15.79,7.54,Revenue +45.22% YoY | Revenue +19.29% QoQ | Profit +21.2% QoQ | EBITDA Margin 116.48%,No recent news
+2026-12-11,SWIGGY.NS,SWIGGY LIMITED,Consumer Cyclical,,,,5.91,,234.3,174.7,,0.0,569761988608,N/A,3443.0,15.73,66.81,-922.0,-16.56,22.97,-560.0,-16.26,N/A,N/A,N/A,0.15,-26.73,-12.53,Revenue +66.81% YoY | Revenue +15.73% QoQ,No recent news
+2026-12-11,SUVEN.NS,SUVEN LIFE SCIENCES LTD,Healthcare,,,,7.56,,303.65,258.85,,1.29,82310504448,N/A,N/A,N/A,N/A,-16.38,87.16,-6.06,N/A,N/A,N/A,N/A,N/A,0.04,-103.98,-59.91,Profit +87.16% QoQ,"Market Trading Guide: Suven Life Sciences among 2 stock recommendations for Friday
+Sunil Singhania’s Rs 2,700 crore-portfolio gets new look; adds 6 new stocks in Q2. Do you own any?
+Stock market update: Nifty Bank index falls 0.67%
+Disclosure Under Regulation 30 Of SEBI(LODR) Regulation, 2015
+Unlock Stock Score, Analyst' Ratings & Recommendations"
+2026-12-11,MARKSANS.NS,MARKSANS PHARMA LIMITED,Healthcare,,,,3.02,,320.0,273.45,,1.29,130346074112,23.69,390.07,13.57,26.4,141.31,-10.09,43.83,232.44,59.59,N/A,N/A,N/A,0.14,18.6,10.87,Revenue +26.4% YoY | Profit +43.83% YoY | EBITDA Margin 59.59%,"Dividend alert! Last day to buy Mazagon Dock, Natco Pharma and 13 other stocks for dividends. Do you own any?
+Marksans Pharma shares rally over 9% after Q1 profit spikes 174% YoY to Rs 159 crore
+War, oil price hikes, and risks: Time to still be contrarian? 5 small-caps from different sectors with upside potential of up to 25%
+Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation
+Unlock Stock Score, Analyst' Ratings & Recommendations"
+2026-12-11,EDELWEISS.NS,EDELWEISS FIN SERV LTD,Financial Services,,,,1.97,,136.19,114.63,,0.68,113954086912,15.45,2021.66,8.29,59.69,192.62,57.6,50.0,N/A,N/A,N/A,N/A,N/A,3.16,13.23,1.76,Revenue +59.69% YoY | Profit +50.0% YoY | Profit +57.6% QoQ,No recent news
+2026-12-11,ATLANTAELE.NS,ATLANTA ELECTRICALS LTD,Industrials,,,,2.08,,1852.0,1331.6,,-0.52,100350091264,28.04,286.44,-15.4,30.66,32.13,-31.4,28.01,63.01,22.0,N/A,N/A,N/A,0.07,25.09,12.39,Revenue +30.66% YoY | ROE 25.09%,"Atlanta Electricals bags Rs 523 crore APTRANSCO transformer order
+Unlock Stock Score, Analyst' Ratings & Recommendations
+Get multiple analysts' prediction on Atlanta Electricals"
+2026-12-11,MANYAVAR.NS,VEDANT FASHIONS LIMITED,Consumer Cyclical,,,,2.13,,519.85,450.1,,0.0,118087573504,30.6,77.93,-12.03,0.32,56.22,-30.26,-19.98,128.35,164.69,N/A,N/A,N/A,0.2,20.21,10.35,EBITDA Margin 164.69% | ROE 20.21%,"Manyavar maker Vedant Fashions struggles to revive growth as same-store sales drop 5.8% in Q2
+Stocks in news: Bharti Airtel, LIC, Titan, ONGC, Bharti Hexacom, Glenmark Pharma and Astral
+Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation
+Unlock Stock Score, Analyst' Ratings & Recommendations
+Get multiple analysts' prediction on Vedant Fashions"
+2026-12-11,SAMHI.NS,SAMHI HOTELS LIMITED,Consumer Cyclical,,,,1.63,,168.36,144.07,,0.0,35799908352,6.98,73.32,2.71,,33.55,83.82,,123.79,168.84,N/A,N/A,N/A,0.79,24.47,5.15,Profit +83.82% QoQ | EBITDA Margin 168.84% | ROE 24.47%,"Marriott International signs strategic agreement with SAMHI Hotels to debut outdoor collection by Marriott Bonvoy in APAC
+Audio Recording Of 'SAMHI Hotels Limited - Capital Market Day'2026'
+Announcement under Regulation 30 (LODR)-Investor Presentation
+Unlock Stock Score, Analyst' Ratings & Recommendations
+Get multiple analysts' prediction on Samhi Hotels"
+2026-12-11,PIIND.NS,PI INDUSTRIES LTD,Basic Materials,,,,4.88,,2218.8,1571.0,,-1.35,204515049472,23.3,860.0,16.77,7.45,122.2,-49.96,-70.14,303.7,35.31,N/A,N/A,N/A,0.03,7.88,3.77,Revenue +16.77% QoQ | EBITDA Margin 35.31%,"MSCI adds LIC, Coforge, Adani Green and Meesho to Emerging Markets Index
+Announcement under Regulation 30 (LODR)-Newspaper Publication
+Get multiple analysts' prediction on PI Industries"
+2026-12-11,UJJIVANSFB.NS,UJJIVAN SMALL FINANC BANK,Financial Services,,,,1.54,,65.25,52.22,,0.68,105739460608,9.08,1543.99,6.97,39.74,365.05,15.33,253.66,N/A,N/A,N/A,N/A,N/A,N/A,16.59,2.05,Revenue +39.74% YoY | Profit +253.66% YoY,No recent news
+2026-12-11,IRB.NS,IRB INFRA DEV LTD.,Industrials,,,,1.51,,19.02,15.69,,-0.52,193972682752,18.04,620.42,-16.72,3.28,260.31,-15.0,84.85,869.0,140.07,N/A,N/A,N/A,0.94,5.15,1.72,Profit +84.85% YoY | EBITDA Margin 140.07%,No recent news
+2026-12-11,LLOYDSENGG.NS,LLOYDS ENGG WORK LIMITED,Industrials,,,,1.5,,96.37,79.29,,-0.52,124407291904,47.87,464.68,10.69,97.12,50.97,-20.32,-1.68,79.53,17.12,N/A,N/A,N/A,0.15,11.36,4.24,Revenue +97.12% YoY,No recent news
+2026-12-11,CRAFTSMAN.NS,CRAFTSMAN AUTOMATION LTD,Consumer Cyclical,,,,4.55,,12739.0,10271.0,,0.0,355674128384,63.44,1772.17,31.24,61.79,153.18,1.75,68.59,412.14,23.26,N/A,N/A,N/A,0.71,12.35,6.0,Revenue +61.79% YoY | Revenue +31.24% QoQ | Profit +68.59% YoY,"Time to pick the right business, hold it longer: 5 stocks from the auto ancillary space with upside potential of up to 20%
 Goldman Sachs initiates coverage on Sansera Engineering, 3 other auto ancillary stocks with upside of up to 28%. Here’s why
 These large- and mid-cap stocks can give more than 20% return in 1 year, according to analysts
 For investors looking beyond the short-term horizon: 5 mid-cap stocks from different sectors with upside potential up to 28%
 Get multiple analysts' prediction on Craftsman Automation"
-2026-12-11,SUNDRMFAST.NS,SUNDRAM FASTENERS LTD,Consumer Cyclical,1074.2,5.66,3.94,2.65,64.9,1165.38,1000.6,-7.82,0.0,225719877632,35.69,804.92,6.76,,172.18,2.25,,307.86,38.25,N/A,N/A,N/A,0.19,14.65,8.56,EBITDA Margin 38.25%,"Auto sales growth to cool post-festive season, says Monarch; bets on Minda Corp, RK Forgings and Sundram Fasteners
+2026-12-11,PTCIL.NS,PTC INDUSTRIES LIMITED,Industrials,,,,1.66,,27625.0,23190.0,,-0.52,394755014656,273.18,49.95,80.55,210.97,33.28,13.99,83.47,61.36,122.83,N/A,N/A,N/A,0.25,9.41,4.9,Revenue +210.97% YoY | Revenue +80.55% QoQ | Profit +83.47% YoY | EBITDA Margin 122.83%,"HDFC Defence Fund raises stakes in BEL, BEML, Bharat Forge and 2 others in October
+Two Trades for Today: A major PSU bank for a 6.3% gain, a mid-cap metal component maker’s stock for a rise of about 6%
+Clarification On Promoter Group Share Sales On 08 December 2026 - Actual Sale Of 40,000 Shares, Not 80,000 Shares
+Announcement under Regulation 30 (LODR)-Press Release / Media Release
+Get multiple analysts' prediction on PTC Industries"
+2026-12-11,AIAENG.NS,AIA ENGINEERING LIMITED,Industrials,,,,2.77,,3746.1,3113.6,,-0.52,0,23.38,492.71,-6.74,5.73,249.73,-17.06,-9.99,361.65,73.4,N/A,N/A,N/A,0.01,15.64,7.83,EBITDA Margin 73.4%,"The Spy Games: There's a secret world of corporate espionage and power plays
+Disclosures under Reg. 29(2) of SEBI (SAST) Regulations, 2011
+Get multiple analysts' prediction on AIA Engineering"
+2026-12-11,RBLBANK.NS,RBL BANK LIMITED,Financial Services,,,,1.69,,417.7,345.65,,0.68,646150881280,30.04,3210.93,24.59,25.81,498.36,112.77,132.64,N/A,N/A,N/A,N/A,N/A,N/A,4.04,0.64,Revenue +25.81% YoY | Revenue +24.59% QoQ | Profit +132.64% YoY | Profit +112.77% QoQ,"Stocks in news: Tata Group, HDFC Bank, Tech Mahindra, RBL Bank, Delta Corp and NCC
+RBI defers merger of Emirates NBD India branches with RBL Bank to April 1, 2027
+Bengaluru techie loses Rs 5.5 lakh in AMEX, RBL Bank credit card fraud despite not making transactions or sharing OTPs, PINs or card details
+Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation
+Get multiple analysts' prediction on RBL Bank"
+2026-12-11,PCJEWELLER.NS,PC JEWELLER LTD,Consumer Cyclical,,,,1.86,,18.51,13.98,,0.0,142848786432,15.24,729.34,18.16,15.38,330.66,48.83,57.8,345.18,47.33,N/A,N/A,N/A,0.04,10.83,5.97,Revenue +18.16% QoQ | Profit +57.8% YoY | Profit +48.83% QoQ | EBITDA Margin 47.33%,"Kalyan Jewellers, Titan Company, PC Jeweller, among others tumble up to 8% as gold extends losses
+PC Jeweller shares drop 4% after Sebi sends warning letters to MD, company secretary. Here's why
+PC Jeweller shares soar 9% after Q2 net profit rises 58% YoY; plans 100 new stores in 18 months
+Announcement under Regulation 30 (LODR)-Allotment
+Unlock Stock Score, Analyst' Ratings & Recommendations"
+2026-12-11,BANKINDIA.NS,BANK OF INDIA,Financial Services,,,,1.57,,181.57,126.32,,0.68,815382790144,6.43,9874.55,3.33,18.16,3308.82,0.19,80.85,N/A,N/A,N/A,N/A,N/A,N/A,14.07,1.05,Profit +80.85% YoY,"Home loan interest rates rise after RBI repo rate hike: HDFC Bank, PNB, Canara Bank and 3 other banks revise lending rates
+RBI's 50-bps hike: Banks raise lending rates, Bank of Maharashtra hikes FD rates by up to 125 bps
+Are good days for FD investors back? 25-50 basis point hike predicted by experts may lead to higher FD rates
+Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation
+Get multiple analysts' prediction on Bank of India"
+2026-12-11,CDSL.NS,CENTRAL DEPO SER (I) LTD,Financial Services,,,,2.28,,1478.0,1188.5,,0.68,290760785920,56.46,98.39,4.36,24.32,173.85,47.94,23.99,250.91,255.02,N/A,N/A,N/A,0.0,26.43,16.44,Profit +47.94% QoQ | EBITDA Margin 255.02% | ROE 26.43%,No recent news
+2026-12-11,HCG.NS,HEALTHCARE GLOB. ENT. LTD,Healthcare,,,,1.51,,645.6,549.65,,1.29,89730629632,846.48,354.93,5.55,13.13,4.79,-65.21,-70.56,136.3,38.4,N/A,N/A,N/A,1.12,1.8,4.01,EBITDA Margin 38.4%,No recent news
+2026-12-11,MEDPLUS.NS,MEDPLUS HEALTH SERV LTD,Healthcare,,,,2.04,,655.7,579.9,,1.29,77506158592,37.17,1526.26,7.54,33.91,56.08,69.02,32.38,190.6,12.49,N/A,N/A,N/A,0.75,10.79,5.44,Revenue +33.91% YoY | Profit +32.38% YoY | Profit +69.02% QoQ,"New indicator for New India: 25 stocks whose numbers can reveal what is in store for the economy and the stock market
+MedPlus Health shares tumble 16% after Q1 profit falls 21% YoY. Should you buy, sell or hold?
+These mid-cap stocks with ‘Strong Buy’ & ‘Buy’ recos can rally over 25%, according to analysts
+Announcement under Regulation 30 (LODR)-Daily Buy Back of equity shares
+Unlock Stock Score, Analyst' Ratings & Recommendations"
+2026-12-11,JSWINFRA.NS,JSW INFRASTRUCTURE LTD,Industrials,,,,2.08,,365.65,314.8,,-0.52,767617859584,49.11,233.35,5.05,,317.92,-8.28,,687.9,294.79,N/A,N/A,N/A,0.45,9.88,5.63,EBITDA Margin 294.79%,"Stocks in news: Coal India, NTPC Green Energy, Power Grid, Mphasis, SAIL and JSW Infrastructure
+JSW Infrastructure Q2 Results: Net profit falls 11% to Rs 328 crore
+Execution Of Share Subscription Agreement And Shareholders' Agreement With Boskalis Contracting APAC PTE. Ltd., Singapore For Formation Of Strategic Partnership
+Announcement under Regulation 30 (LODR) - Bagging/receiving of order(s) or contract(s)
+Get multiple analysts' prediction on JSW Infrastructure"
+2026-12-11,SUPREMEIND.NS,SUPREME INDUSTRIES LTD,Industrials,,,,1.98,,3607.16,3060.0,,-0.52,387980722176,34.64,2359.82,32.32,31.87,262.44,-6.51,29.73,469.3,19.89,N/A,N/A,N/A,0.01,18.66,10.62,Revenue +31.87% YoY | Revenue +32.32% QoQ,"Nifty rally faces crucial test at key resistance levels: Analysts
+These large-, mid- and small-cap stocks can give more than 25% return in 1 year, according to analysts
+LIC dividend alert! Last day to buy insurance behemoth’s shares for Rs 10 dividend
+Dividends & bonus issues: LIC, Asian Paints among 35 stocks turning ex-record date this week. How many do you own?
+Get multiple analysts' prediction on Supreme Ind."
+2026-12-11,TRIDENT.NS,TRIDENT LIMITED,Consumer Cyclical,,,,1.97,,27.9,20.49,,0.0,135797317632,28.35,809.49,-8.2,-15.63,175.58,11.06,93.09,336.54,41.57,N/A,N/A,N/A,0.29,10.11,6.17,Profit +93.09% YoY | EBITDA Margin 41.57%,No recent news
+2026-12-11,CHENNPETRO.NS,CHENNAI PETROLEUM CORP LT,Energy,,,,2.03,,1566.9,1194.2,,-0.88,174375239680,3.06,16917.66,-33.25,18.23,2247.03,117.87,5703.57,3069.62,18.14,N/A,N/A,N/A,0.16,50.87,26.55,Profit +5703.57% YoY | Profit +117.87% QoQ | ROE 50.87%,No recent news
+2026-12-11,BPCL.NS,BHARAT PETROLEUM CORP  LT,Energy,,,,2.07,,319.9,281.95,,-0.88,1323244191744,8.25,131951.25,-11.82,,4863.05,359.68,,7550.89,5.72,N/A,N/A,N/A,0.62,16.17,5.28,Profit +359.68% QoQ,No recent news
+2026-12-11,ADANIENT.NS,ADANI ENTERPRISES LIMITED,Energy,,,,1.68,,2745.8,2477.0,,-0.88,3351004839936,52.77,26094.53,20.45,,1492.04,228.6,-54.84,4369.6,16.75,N/A,N/A,N/A,1.14,6.44,2.58,Revenue +20.45% QoQ | Profit +228.6% QoQ,"Adani Enterprises NCD issue oversubscribed 3.6 times, closes at Rs 1,787 crore as HNIs drive demand
+After iPhone success, India now makes a grab for the heart of AI infra
+What's Adani's secret sauce? It never stops at the business it enters
+Intimation In Relation To Early Closure Of The Public Issuance Of Non-Convertible Debentures
+Get multiple analysts' prediction on Adani Ent."
+2026-12-11,SUNFLAG.NS,SUNFLAG IRON AND STEEL CO,Basic Materials,,,,1.62,,442.5,353.75,,-1.35,71637237760,32.69,712.54,5.7,15.78,58.83,-10.93,29.21,123.8,17.37,N/A,N/A,N/A,0.04,2.12,1.81,—,No recent news
+2026-12-11,INDIGO.NS,INTERGLOBE AVIATION LTD,Industrials,,,,1.56,,5720.0,4549.0,,-0.52,2250405314560,N/A,21127.2,-3.55,,-1878.6,-690.66,,-218.7,-1.04,N/A,N/A,N/A,17.39,-60.12,3.21,—,"DGCA passes orders against IndiGo over July audit findings, penalises employees Rs 3.75 lakh
+Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation
+Get multiple analysts' prediction on InterGlobe"
+2026-12-11,SAILIFE.NS,SAI LIFE SCIENCES LIMITED,Healthcare,,,,1.59,,2031.9,1389.4,,1.29,429662339072,115.03,372.75,14.76,23.54,98.32,34.16,62.63,190.35,51.07,N/A,N/A,N/A,0.23,15.18,8.57,Profit +62.63% YoY | Profit +34.16% QoQ | EBITDA Margin 51.07%,No recent news
+2026-12-11,MPHASIS.NS,MPHASIS LIMITED,Technology,,,,1.89,,2618.4,2353.5,,3.85,458647437312,22.92,2474.5,2.73,,561.13,14.63,,976.39,39.46,N/A,N/A,N/A,0.3,19.61,9.35,EBITDA Margin 39.46%,"Mphasis shares fall 3% as Blackstone plans 9.5% stake sale worth Rs 4,158 crore
+Stocks in news: Coal India, NTPC Green Energy, Power Grid, Mphasis, SAIL and JSW Infrastructure
+Blackstone to sell 9% stake in Mphasis for Rs 4,158 crore
+Disclosure Under Regulation 30 Of The SEBI (Listing Obligations And Disclosure Requirements) Regulations, 2015 -MSCI ESG Rating
+Get multiple analysts' prediction on Mphasis"
+2026-12-11,JUBLPHARMA.NS,JUBILANT PHARMOVA LTD,Healthcare,,,,5.65,,1069.95,916.35,,1.29,177393631232,63.46,760.1,1.52,22.95,31.2,-44.78,-69.68,254.9,33.54,N/A,N/A,N/A,0.6,3.82,2.56,EBITDA Margin 33.54%,"Stocks in news: Tata Motors PV, Eicher Motors, Belrise Industries and Patanjali Foods
+Disclosures under Reg. 29(1) of SEBI (SAST) Regulations, 2011
+Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation
 Unlock Stock Score, Analyst' Ratings & Recommendations
-Get multiple analysts' prediction on Sundram Fasteners"
-2026-12-11,CARBORUNIV.NS,CARBORUNDUM UNIVERSAL LTD,Industrials,1088.9,5.19,6.3,11.97,68.1,1196.2,975.0,-8.97,-0.52,207446491136,140.14,580.6,0.79,28.98,12.45,-83.7,-79.88,209.18,36.03,N/A,N/A,N/A,0.12,3.17,4.4,Revenue +28.98% YoY | EBITDA Margin 36.03%,"Murugappa Group's Carborundum Universal shares surge 15% as it enters semiconductor manufacturing with Rs 1,307 crore plant
+Get multiple analysts' prediction on Jubilant Life"
+2026-12-11,SFL.NS,SHEELA FOAM LIMITED,Consumer Cyclical,,,,2.13,,616.85,507.9,,0.0,57872297984,23.14,665.97,2.42,35.45,46.29,-24.66,607.8,104.95,15.76,N/A,N/A,N/A,0.25,7.85,3.56,Revenue +35.45% YoY | Profit +607.8% YoY,"Long-term investing with a different perspective: Stocks of 5 companies with strong brands which have stood the test of time
+Better placed than many: 4 stocks from different sectors, common thread, MOAT of strong brands, with an upside potential of up to 43 %
+Buy Sheela Foam, target price Rs 1150: ICICI Securities
+Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation
+Unlock Stock Score, Analyst' Ratings & Recommendations"
+2026-12-11,IFBIND.NS,IFB INDUSTRIES LTD,Consumer Cyclical,,,,1.98,,1203.8,1031.9,,0.0,48622555136,32.85,983.57,-1.81,,38.34,-10.94,,87.05,8.85,N/A,N/A,N/A,0.16,14.81,5.02,—,"Stock picks of the week: 6 stocks with consistent score improvement and an upside potential of up to 17%
+IFB Industries Q4 results: Net profit rises two fold to Rs 42.67 crore
+Mukul Agrawal purchases 10 new stocks in Q2; ups stake in 5. How many do you own?
+Announcement under Regulation 30 (LODR)-Newspaper Publication
+Unlock Stock Score, Analyst' Ratings & Recommendations"
+2026-12-11,CARBORUNIV.NS,CARBORUNDUM UNIVERSAL LTD,Industrials,,,,11.97,,1196.2,975.0,,-0.52,208075145216,140.57,580.6,0.79,28.98,12.45,-83.7,-79.88,209.18,36.03,N/A,N/A,N/A,0.12,3.17,4.4,Revenue +28.98% YoY | EBITDA Margin 36.03%,"Murugappa Group's Carborundum Universal shares surge 15% as it enters semiconductor manufacturing with Rs 1,307 crore plant
 Announcement under Regulation 30 (LODR)-Press Release / Media Release
 Announcement under Regulation 30 (LODR)-Acquisition
 Strategic Partnership Agreement With M/S. Infineon Technologies AG
 Get multiple analysts' prediction on Carborundum Uni"
-2026-12-11,EDELWEISS.NS,EDELWEISS FIN SERV LTD,Financial Services,120.47,5.09,1.9,1.97,32.3,136.19,114.63,-11.54,0.68,114029813760,15.46,2021.66,8.29,59.69,192.62,57.6,50.0,N/A,N/A,N/A,N/A,N/A,3.16,13.23,1.76,Revenue +59.69% YoY | Profit +50.0% YoY | Profit +57.6% QoQ,No recent news
+2026-12-11,JUBLINGREA.NS,JUBILANT INGREVIA LIMITED,Basic Materials,,,,2.05,,645.25,552.3,,-1.35,92265078784,26.46,721.61,14.8,,111.43,5.3,,221.41,30.68,N/A,N/A,N/A,0.27,11.03,5.86,EBITDA Margin 30.68%,"Pharma industry steps up API investments to cut import dependence, move up value chain
+Grant Of Stock Options Under Jubilant Ingrevia Employees Stock Option Plan 2021, As Amended
+Shareholder Meeting / Postal Ballot-Scrutinizer""s Report
+Shareholder Meeting / Postal Ballot-Outcome of Postal_Ballot
+Get multiple analysts' prediction on Jubilant Ingrevia"
+2026-12-11,INFY.NS,INFOSYS LIMITED,Technology,,,,1.53,,1252.8,997.16,,3.85,4876994609152,16.03,354.7,1.87,0.88,81.7,-0.24,-2.62,115.2,32.48,N/A,N/A,101.4,0.09,29.95,16.15,EBITDA Margin 32.48% | ROE 29.95%,"Amazon's qcomm edge; VCs hire deeptech experts
+Anthropic announces Rs 7.6 crore salary for Python, machine learning experts: Claude maker is hiring for research roles and willing to sponsor work visas too; check details
+The billion-dollar giving club! Nandan Nilekani, Shiv Nadar, Abhishek Lodha among Forbes' 10 heroes of philanthropy
+Announcement under Regulation 30 (LODR)-Newspaper Publication
+Get multiple analysts' prediction on Infosys"
+2026-12-11,KWIL.NS,KWALITY WALL'S (INDIA) L,Consumer Defensive,,,,2.48,,44.42,34.42,,-0.12,98118926336,N/A,243.0,-48.54,-41.19,-17.2,-133.93,-145.74,27.2,11.19,N/A,N/A,N/A,0.74,N/A,N/A,—,No recent news
+2026-12-11,ELECTCAST.NS,ELECTROSTEEL CASTINGS LTD,Industrials,,,,1.67,,78.45,61.45,,-0.52,38500536320,41.25,800.74,9.89,12.39,50.75,5.02,-35.18,138.85,17.34,N/A,N/A,N/A,0.28,1.57,0.58,—,"Stocks in news: Hindustan Zinc, UGRO Capital, Delhivery, M&M, Vishal Mega Mart
+Little talked about, but not little businesses: 5 stocks of raw material suppliers to key industries, with an upside potential of up to 56%
+Amidst volatility: Be contrarian or sit it out? 6 mid-caps from different sectors with an upside potential of up to 36%
+Revised Page Pursuant To Regulation 52(4) Of The SEBI (LODR) Regulations, 2015 For The Quarter And Half Year Ended 30 September, 2026
+Unlock Stock Score, Analyst' Ratings & Recommendations"
+2026-12-11,CUB.NS,CITY UNION BANK LTD,Financial Services,,,,1.76,,248.8,207.0,,0.68,203309547520,12.89,1222.97,14.97,32.11,415.91,8.71,,N/A,N/A,N/A,N/A,N/A,N/A,14.11,1.59,Revenue +32.11% YoY,"City Union Bank shares rally 7% after Q2 net profit grows 27% YoY to Rs 416 Crore
+Rs 77,538 spent from a man's ATM card for shopping in Philippines while he had it with him in India, court orders bank to refund only Rs 41,852
+Get multiple analysts' prediction on City Union Bank"
+2026-12-11,CROMPTON.NS,CROMPT GREA CON ELEC LTD,Consumer Cyclical,,,,2.39,,223.4,191.55,,0.0,130534424576,N/A,1589.35,3.41,21.29,119.34,-15.05,,222.18,13.98,N/A,N/A,N/A,0.06,-4.42,7.46,—,No recent news
+2026-12-11,RALLIS.NS,RALLIS INDIA LTD,Basic Materials,,,,3.09,,204.93,177.81,,-1.35,35004399616,17.8,511.0,-19.78,-16.23,85.0,-32.0,-10.53,134.0,26.22,N/A,N/A,N/A,0.05,9.28,4.62,EBITDA Margin 26.22%,"These large-, mid- and small-cap stocks can give more than 20% return in 1 year, according to analysts
+Tata Chemicals Q1 Results: Profit plunges 81% to Rs 60 crore on higher expenses
+Dr Lal PathLabs shares soar 8% after Q1 earnings beat estimates. What Nomura, Nuvama, other brokerages are saying?
+Have all possible headwinds been priced in by the street? 7 agro-chem stocks with upside potential of up to 38%
+Unlock Stock Score, Analyst' Ratings & Recommendations"
+2026-12-11,AVL.NS,ADITYA VISION LIMITED,Consumer Cyclical,,,,3.31,,586.2,517.6,,0.0,64698163200,46.35,490.0,-51.04,25.96,18.0,-76.69,38.46,47.0,9.59,N/A,N/A,N/A,0.75,20.6,10.46,Revenue +25.96% YoY | Profit +38.46% YoY | ROE 20.6%,"Want an early signal on the economy and stocks this festive season? Watch 19 stocks, and what their managements say in the next 20 days
+New indicator for New India: 25 stocks whose numbers can reveal what is in store for the economy and the stock market
+Bihar Elections 2025: 9 stocks to watch out for as vote counting underway
+Promoters and other insiders sell shares worth Rs 25,500 crore in 2025. Check top 5 names
+Unlock Stock Score, Analyst' Ratings & Recommendations"
+2026-12-11,GVT&D.NS,GE VERNOVA T&D INDIA LTD,Industrials,,,,1.57,,4455.0,3700.0,,-0.52,1064129396736,72.64,1124.48,4.4,,431.39,18.84,,600.07,53.36,N/A,N/A,N/A,0.01,53.41,16.53,EBITDA Margin 53.36% | ROE 53.41%,No recent news
+2026-12-11,EPL.NS,EPL LIMITED,Consumer Cyclical,,,,1.55,,239.1,214.99,,0.0,70637109248,17.97,678.3,20.48,39.22,110.1,11.66,5.56,298.2,43.96,N/A,N/A,N/A,0.34,13.76,7.98,Revenue +39.22% YoY | Revenue +20.48% QoQ | EBITDA Margin 43.96%,"EPL Q2 Results: Profit rises 4% YoY to Rs 111 crore
+Blackstone-backed Epsilon Bidco may sell 26% stake in EPL in Rs 1,985-crore block deal
+Market Trading Guide: 360 One Wam among 6 stock recommendations for Wednesday
+Announcement under Regulation 30 (LODR)-Code of Conduct under SEBI (PIT) Regulations, 2015
+Unlock Stock Score, Analyst' Ratings & Recommendations"
+2026-12-11,DATAPATTNS.NS,DATA PATTERNS INDIA LTD,Industrials,,,,1.54,,4812.0,3767.7,,-0.52,262732759040,109.32,41.25,68.23,-78.18,21.82,-1.09,-55.64,39.52,95.81,N/A,N/A,N/A,0.0,14.75,10.48,Revenue +68.23% QoQ | EBITDA Margin 95.81%,"Two Trades for Today: A private sector defence firm for a 7.65% upmove, a mid-cap capital goods stock for an almost 6% gain
+Data Patterns shares fall nearly 7% after Q1 profit declines 14% YoY to Rs 22 crore
+Two Trades for Today: A defence electronics player for an 8.35% rise, a mid-cap transmission equipment stock for a 7% gain
+Get multiple analysts' prediction on Data Patterns (India)"
+2026-12-11,FEDERALBNK.NS,FEDERAL BANK LTD,Financial Services,,,,1.82,,377.6,328.2,,0.68,854685908992,17.23,5120.02,16.22,35.6,1498.65,19.31,63.19,N/A,N/A,N/A,N/A,N/A,N/A,13.27,1.33,Revenue +35.6% YoY | Revenue +16.22% QoQ | Profit +63.19% YoY,"Race for savers' funds: Federal, South Indian Banks latest to hike deposit rates
+Federal Bank hikes FD interest rates: Senior citizens can earn 7.65%; check latest rates
+Latest FD interest rates in November 2026: HDFC Bank, ICICI Bank, PNB, Canara Bank and 8 other banks offer up to 8.25%; check rates
+Announcement under Regulation 30 (LODR)-Allotment of ESOP / ESPS
+Get multiple analysts' prediction on Federal Bank"
+2026-12-11,DEVYANI.NS,DEVYANI INTERNATIONAL LTD,Consumer Cyclical,,,,4.8,,132.03,116.18,,0.0,157988896768,N/A,690.41,-4.0,9.09,-0.24,-101.65,-106.23,244.64,35.43,N/A,N/A,N/A,1.82,-0.15,2.33,EBITDA Margin 35.43%,"CCI clears five major deals across food, energy, fintech and telecom sectors
+Get multiple analysts' prediction on Devyani Int"
+2026-12-11,PATANJALI.NS,PATANJALI FOODS LIMITED,Consumer Defensive,,,,5.26,,429.44,346.35,,-0.12,362884202496,19.38,9967.35,1.5,,419.76,25.03,,509.52,5.11,N/A,N/A,N/A,0.22,14.66,5.42,Profit +25.03% QoQ,No recent news
+2026-12-11,KARURVYSYA.NS,KARUR VYSYA BANK LTD,Financial Services,,,,3.19,,393.5,327.5,,0.68,314891862016,10.65,1932.18,3.63,26.57,787.69,4.23,51.06,N/A,N/A,N/A,N/A,N/A,N/A,20.99,2.11,Revenue +26.57% YoY | Profit +51.06% YoY | ROE 20.99%,"Two Trades for Today: A top consumer electricals maker for a 6.35% rise, a mid-cap private bank for a gain of 6%
+Stock Radar: Karur Vysya Bank stock retreats from October highs; took support above 50-DMA; time to buy?
+Diwali 2026: Will banking stocks shine in Samvat 2083? Analysts list top picks
+Schedule of Institutional Investors/Analysts meet
+Get multiple analysts' prediction on Karur Vysya Bank"
+2026-12-11,MSUMI.NS,MOTHERSON SUMI WRNG IND L,Consumer Cyclical,,,,1.59,,42.71,33.46,,0.0,274086608896,39.36,2851.26,21.06,76.75,223.37,53.71,56.09,374.72,13.14,N/A,N/A,N/A,0.14,34.42,12.91,Revenue +76.75% YoY | Revenue +21.06% QoQ | Profit +56.09% YoY | Profit +53.71% QoQ | ROE 34.42%,No recent news
+2026-12-11,HINDPETRO.NS,HINDUSTAN PETROLEUM CORP,Energy,,,,2.11,,400.15,329.0,,-0.88,837298159616,58.3,121234.61,-20.79,22.18,3625.22,129.56,-11.82,8079.36,6.66,N/A,N/A,N/A,1.4,2.62,1.11,Profit +129.56% QoQ,No recent news
+2026-12-11,APOLLOTYRE.NS,APOLLO TYRES LTD,Consumer Cyclical,,,,4.12,,437.35,379.45,,0.0,289658994688,16.63,4904.35,16.16,31.29,292.29,-16.22,13.27,897.88,18.31,N/A,N/A,N/A,0.31,10.53,4.95,Revenue +31.29% YoY | Revenue +16.16% QoQ,"Who is Syra Kanwar? The Apollo Tyres heiress makes her debut at Le Bal Paris. Check her education, qualification and background
+5 stocks with consistent score improvement and upside potential of up to 28% in 1 year, according to analyst
+Announcement under Regulation 30 (LODR)-Newspaper Publication
+Get multiple analysts' prediction on Apollo Tyres"
+2026-12-11,BECTORFOOD.NS,MRS BECTORS FOOD SPE LTD,Consumer Defensive,,,,1.58,,236.32,181.59,,-0.12,67369082880,42.36,338.93,16.93,10.12,45.74,17.99,25.28,91.76,27.07,N/A,N/A,N/A,0.15,12.4,6.61,Revenue +16.93% QoQ | EBITDA Margin 27.07%,No recent news
+2026-12-11,NH.NS,NARAYANA HRUDAYALAYA LTD.,Healthcare,,,,2.02,,2089.5,1646.9,,1.29,424478670848,48.97,1626.76,3.87,85.66,301.03,45.3,16.6,603.01,37.07,N/A,N/A,N/A,1.21,19.07,7.73,Revenue +85.66% YoY | Profit +45.3% QoQ | EBITDA Margin 37.07%,"For medium-term risk-takers: 5 mid-cap stocks from different sectors with upside potential of up to 22%
+For investors who can be both optimistic and volatility-ready: 5 mid-cap stocks with upside potential of up to 31%
+For investors with patience and ability to take moderate risk: 5 mid-cap stocks with upside potential of up to 26%
+These large-caps have ‘strong buy’ & ‘buy’ recos and an upside potential of up 32%, according to analysts
+Get multiple analysts' prediction on Narayana Hruday"
+2026-12-11,NORTHARC.NS,NORTHERN ARC CAPITAL LTD,Financial Services,,,,1.56,,289.55,241.8,,0.68,39646728192,8.49,507.86,12.21,41.39,129.32,13.11,59.55,369.92,72.84,N/A,N/A,N/A,3.34,12.12,2.85,Revenue +41.39% YoY | Profit +59.55% YoY | EBITDA Margin 72.84%,"Beyond stocks and mutual funds: 7 things wealthy investors should know about returns, risks and asset allocation
+ETMarkets Management Talk | Northern Arc sees D2C lending contributing over 75% of its loan book in the next few years
+Unlock Stock Score, Analyst' Ratings & Recommendations
+Get multiple analysts' prediction on Northern Arc Capital
+Motilal Oswal Nifty Microcap 250 Index Direct-G"
+2026-12-11,BIRLACORPN.NS,BIRLA CORPORATION LTD,Basic Materials,,,,1.59,,850.75,776.3,,-1.35,63529410560,12.69,913.11,-0.72,26.34,37.47,-67.62,-58.59,253.57,27.77,N/A,N/A,N/A,0.4,6.78,3.63,Revenue +26.34% YoY | EBITDA Margin 27.77%,"Inside 11-quarter high earnings pomp, 46 companies may wipe out up to 84% of their Q2 profits
+These mid-cap stocks with ‘Strong Buy’ & ‘Buy’ recos can rally over 25%, according to analysts
+Stocks in news: TCS, JSW Infra, Craftsman Automation, IIFL Finance, Transrail Lighting
+Birla Corporation Q4 results: Cons PAT jumps 14% despite marginal revenue uptick; Rs 12.50/share dividend announced
+Unlock Stock Score, Analyst' Ratings & Recommendations"
+2026-12-11,USHAMART.NS,USHA MARTIN LTD.,Basic Materials,,,,2.72,,493.0,442.95,,-1.35,133662171136,24.86,493.57,-4.96,6.57,135.37,-4.66,34.12,217.34,44.03,N/A,N/A,N/A,0.08,16.75,10.26,Profit +34.12% YoY | EBITDA Margin 44.03%,"For investors who can be both optimistic and volatility-ready: 5 mid-cap stocks with upside potential of up to 31%
+These mid-caps have ‘strong buy’ & ‘buy’ recos and an upside potential of over 25%, according to analysts
+These mid-caps have ‘strong buy’ and ‘buy’ recos and upside potential of over 25%, according to analysts
+Disclosures under Reg. 29(2) of SEBI (SAST) Regulations, 2011
+Get multiple analysts' prediction on Usha Martin"
+2026-12-11,RAMCOCEM.NS,THE RAMCO CEMENTS LIMITED,Basic Materials,,,,1.63,,841.65,719.65,,-1.35,185016942592,30.44,459.33,-55.21,-46.55,40.43,29.46,-52.45,333.39,72.58,N/A,N/A,N/A,0.49,7.76,1.98,Profit +29.46% QoQ | EBITDA Margin 72.58%,"Short-term headwind or structural story: Which is important? 9 cement sector stocks with upside potential of up to 28%
+Stocks in news: TCS, ICICI Bank, Hindustan Copper and Piramal Finance
+Ramco Cements shares in focus as Q3 net profit jumps 19% to Rs 387 crore
+Announcement under Regulation 30 (LODR)-Amendments to Memorandum & Articles of Association
+Get multiple analysts' prediction on Ramco Cements"
+2026-12-11,GMRAIRPORT.NS,GMR AIRPORTS LIMITED,Industrials,,,,1.6,,105.0,86.38,,-0.52,1026865168384,234.93,2237.79,1.32,13.09,-14.92,-116.39,59.77,1130.08,50.5,N/A,N/A,N/A,N/A,N/A,4.73,Profit +59.77% YoY | EBITDA Margin 50.5%,No recent news
+2026-12-11,TMB.NS,TAMILNAD MERCA BANK LTD,Financial Services,,,,1.75,,896.55,722.45,,0.68,116896792576,7.41,1039.41,3.58,28.2,451.14,9.63,47.97,N/A,N/A,N/A,N/A,N/A,N/A,15.61,2.04,Revenue +28.2% YoY | Profit +47.97% YoY,No recent news
+2026-12-11,CEATLTD.NS,CEAT LIMITED,Consumer Cyclical,,,,3.83,,3584.0,3060.2,,0.0,149879504896,29.07,3115.0,9.15,39.75,112.0,2700.0,-39.78,462.0,14.83,N/A,N/A,N/A,0.82,10.79,5.52,Revenue +39.75% YoY | Profit +2700.0% QoQ,"Stocks in news: Jio Financial Services, IIFL Finance, Nalco, LT Foods and Samvardhana Motherson
+CEAT Limited Has Informed The Exchange About Loss Of Share Certificates
+Shareholder Meeting / Postal Ballot-Scrutinizer""s Report
+Get multiple analysts' prediction on Ceat"
+2026-12-11,ONESOURCE.NS,ONESOURCE SPECL PHARMA L,Healthcare,,,,1.93,,1620.0,1334.1,,1.29,161816690688,N/A,147.43,3.59,32.71,57.48,129.96,448.25,164.25,111.4,N/A,N/A,N/A,0.3,-0.03,0.59,Revenue +32.71% YoY | Profit +448.25% YoY | Profit +129.96% QoQ | EBITDA Margin 111.4%,No recent news
+2026-12-11,SAIL.NS,STEEL AUTHORITY OF INDIA,Basic Materials,,,,3.62,,177.7,158.74,,-1.35,648079343616,11.56,16801.83,54.84,35.83,1750.47,6.47,135.09,4529.6,26.96,N/A,N/A,N/A,0.5,9.28,4.27,Revenue +35.83% YoY | Revenue +54.84% QoQ | Profit +135.09% YoY | EBITDA Margin 26.96%,"Mehta Hitech Industries, Milestone Gears IPO allotment today: How to check if you got shares on KFin Technologies, NSE and BSE
+SAIL shares fall 5% as Rs 4,279 crore OFS opens at 9% discount. Hereâs all you need to know
+Government plans to sell up to 7% in SAIL via OFS
+Announcement under Regulation 30 (LODR)-Change in Management
+Get multiple analysts' prediction on SAIL"
+2026-12-11,BANCOINDIA.NS,BANCO PRODUCTS (I) LTD,Consumer Cyclical,,,,16.19,,711.35,558.4,,0.0,112141238272,21.64,661.59,0.89,17.36,165.37,35.13,19.06,268.31,40.56,N/A,N/A,N/A,0.28,29.8,12.88,Profit +35.13% QoQ | EBITDA Margin 40.56% | ROE 29.8%,No recent news
+2026-12-11,JKTYRE.NS,JK TYRE & INDUSTRIES LTD,Consumer Cyclical,,,,2.14,,383.25,300.4,,0.0,111279751168,22.22,3401.26,22.87,,65.11,47.84,-71.3,343.14,10.09,N/A,N/A,N/A,1.01,8.65,4.6,Revenue +22.87% QoQ | Profit +47.84% QoQ,"Stock picks of the week: 5 stocks with consistent score improvement and upside potential of up to 21% in 1 year, according to analysts
+Tyres stocks: A contrarian, tactical bet in the current market? 4 stocks with upside potential of up to 19%, according to analysts
+These mid-caps have ‘strong buy’ & ‘buy’ recos and an upside potential of over 25%, according to analysts
+These mid-cap stocks with ‘Strong Buy’ & ‘Buy’ recos can rally over 25%, according to analysts
+Get multiple analysts' prediction on JK Tyre"
+2026-12-11,FIVESTAR.NS,FIVE-STAR BUS FIN LTD,Financial Services,,,,2.43,,513.25,368.7,,0.68,105097682944,9.7,371.77,3.16,8.27,299.32,10.28,12.39,483.41,130.03,N/A,N/A,N/A,1.01,15.19,7.07,EBITDA Margin 130.03%,No recent news
