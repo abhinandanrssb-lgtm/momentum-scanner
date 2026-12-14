@@ -1,18 +1,25 @@
 Date,Stock,Company,Sector,Close Price,Daily Gain %,Week Gain %,Volume Spike (x avg),RSI (14d),52W High,52W Low,Dist from 52W High %,Sector Weekly Gain %,Market Cap,P/E Ratio,Revenue (Cr),Revenue QoQ %,Revenue YoY %,Net Profit (Cr),Profit QoQ %,Profit YoY %,Operating Profit (Cr),EBITDA Margin %,EPS,EPS Growth YoY %,Operating CF (Cr),Debt to Equity,ROE %,ROCE %,Growth Flags,News (Last 2 Days)
-2026-12-11,BANCOINDIA.NS,BANCO PRODUCTS (I) LTD,Consumer Cyclical,798.1,14.74,13.58,16.19,73.9,798.1,558.4,0.0,0.0,112141238272,21.64,661.59,0.89,17.36,165.37,35.13,19.06,268.31,40.56,N/A,N/A,N/A,0.28,29.8,12.88,Profit +35.13% QoQ | EBITDA Margin 40.56% | ROE 29.8%,No recent news
-2026-12-11,SWIGGY.NS,SWIGGY LIMITED,Consumer Cyclical,217.23,12.67,22.48,5.91,72.5,234.3,174.7,-7.29,0.0,569761988608,N/A,3443.0,15.73,66.81,-922.0,-16.56,22.97,-560.0,-16.26,N/A,N/A,N/A,0.15,-26.73,-12.53,Revenue +66.81% YoY | Revenue +15.73% QoQ,No recent news
-2026-12-11,DBREALTY.NS,VALOR ESTATE LIMITED,Real Estate,84.89,9.07,6.29,6.08,54.6,90.91,75.62,-6.62,0.0,46104576000,177.08,83.06,60.54,20.32,8.46,776.32,-15.89,35.95,43.28,N/A,N/A,N/A,0.24,0.26,3.59,Revenue +60.54% QoQ | Profit +776.32% QoQ | EBITDA Margin 43.28%,No recent news
-2026-12-11,CRAFTSMAN.NS,CRAFTSMAN AUTOMATION LTD,Consumer Cyclical,13606.0,6.81,11.85,4.55,84.3,13606.0,10271.0,0.0,0.0,355674128384,63.44,1772.17,31.24,61.79,153.18,1.75,68.59,412.14,23.26,N/A,N/A,N/A,0.71,12.35,6.0,Revenue +61.79% YoY | Revenue +31.24% QoQ | Profit +68.59% YoY,"Time to pick the right business, hold it longer: 5 stocks from the auto ancillary space with upside potential of up to 20%
-Goldman Sachs initiates coverage on Sansera Engineering, 3 other auto ancillary stocks with upside of up to 28%. Here’s why
-These large- and mid-cap stocks can give more than 20% return in 1 year, according to analysts
-For investors looking beyond the short-term horizon: 5 mid-cap stocks from different sectors with upside potential up to 28%
-Get multiple analysts' prediction on Craftsman Automation"
-2026-12-11,SUNDRMFAST.NS,SUNDRAM FASTENERS LTD,Consumer Cyclical,1074.2,5.66,3.94,2.65,64.9,1165.38,1000.6,-7.82,0.0,224627228672,35.51,804.92,6.76,,172.18,2.25,,307.86,38.25,N/A,N/A,N/A,0.19,14.65,8.56,EBITDA Margin 38.25%,"Auto sales growth to cool post-festive season, says Monarch; bets on Minda Corp, RK Forgings and Sundram Fasteners
-Unlock Stock Score, Analyst' Ratings & Recommendations
-Get multiple analysts' prediction on Sundram Fasteners"
-2026-12-11,CARBORUNIV.NS,CARBORUNDUM UNIVERSAL LTD,Industrials,1088.9,5.19,6.3,11.97,68.1,1196.2,975.0,-8.97,-0.52,208075145216,140.57,580.6,0.79,28.98,12.45,-83.7,-79.88,209.18,36.03,N/A,N/A,N/A,0.12,3.17,4.4,Revenue +28.98% YoY | EBITDA Margin 36.03%,"Murugappa Group's Carborundum Universal shares surge 15% as it enters semiconductor manufacturing with Rs 1,307 crore plant
+2026-12-14,AVANTIFEED.NS,AVANTI FEEDS LIMITED,Consumer Defensive,798.7,11.09,10.88,16.65,73.2,798.7,658.7,0.0,-1.66,108819390464,23.64,1430.19,-9.34,,68.95,-33.25,-54.92,128.44,8.98,N/A,N/A,N/A,0.0,13.74,6.63,—,"Dividend alert! Last day to buy Maruti Suzuki, Grasim and 36 other stocks for payouts. Do you own any?
+Trump tariff refunds begin today: Gokaldas Exports, Avanti Feeds, other textile and shrimp stocks rally up to 7%
+Trump tariffs axed and the 150-day factor: 3 sectors, 15 stocks where real business was hit by tariffs; now the noise may increase
+Agrochem stocks surge on strong Q3, trade deal
+Get multiple analysts' prediction on Avanti Feeds"
+2026-12-14,TATACOMM.NS,TATA COMMUNICATIONS LTD,Communication Services,1884.3,8.64,7.03,7.9,73.2,1884.3,1654.4,0.0,0.0,537308200960,48.74,3181.47,1.19,16.58,341.03,154.06,46.89,1438.29,45.21,N/A,N/A,N/A,3.71,33.76,4.9,Profit +46.89% YoY | Profit +154.06% QoQ | EBITDA Margin 45.21% | ROE 33.76%,"Two Trades for Today: A diagnostics provider for a 7.05% gain, a large-cap communications stock for an almost 7% upmove
+Market Trading Guide: Tata Steel among 5 stocks to buy on Tuesday for healthy returns
+KKR, Singtel and Tata Communications put data centre company STT GDC India up for sale at over $5.5 billion
+5 stocks with consistent score improvement and upside potential of up to 34% in 1 year, according to analysts
+Get multiple analysts' prediction on Tata Comm"
+2026-12-14,MINDACORP.NS,MINDA CORPORATION LTD,Consumer Cyclical,780.6,7.85,11.62,11.51,67.5,780.6,594.35,0.0,0.0,189694312448,33.37,1429.76,21.13,,142.97,-30.61,,260.42,18.21,N/A,N/A,N/A,0.55,20.02,6.34,Revenue +21.13% QoQ | ROE 20.02%,"Auto sales growth to cool post-festive season, says Monarch; bets on Minda Corp, RK Forgings and Sundram Fasteners
+Stocks in news: NSE, BSE, SBI, Happiest Minds, MCX, IEX and Minda Corp
+The Board Has Approved The Capacity Expansion Projects.
+Board Meeting Outcome for Outcome Of Board Meeting
+Get multiple analysts' prediction on Minda Corp."
+2026-12-14,ENDURANCE.NS,ENDURANCE TECHNO. LTD.,Consumer Cyclical,2970.4,7.71,18.56,11.2,74.2,2970.4,2233.4,0.0,0.0,417824899072,41.09,3025.33,16.19,47.42,274.29,12.17,20.69,583.93,19.3,N/A,N/A,N/A,0.19,15.09,6.96,Revenue +47.42% YoY | Revenue +16.19% QoQ,No recent news
+2026-12-14,PARADEEP.NS,PARADEEP PHOSPHATES LTD,Basic Materials,148.45,7.64,6.1,15.57,61.8,148.45,129.1,0.0,-2.51,154168328192,18.13,5976.66,33.68,,121.01,-69.17,,431.2,7.21,N/A,N/A,N/A,1.38,12.53,5.31,Revenue +33.68% QoQ,No recent news
+2026-12-14,SHILPAMED.NS,SHILPA MEDICARE LTD,Healthcare,956.1,6.72,6.67,2.73,67.1,991.5,835.65,-3.57,0.94,186995769344,55.98,188.88,39.76,79.02,79.18,-21.51,79.67,150.93,79.91,N/A,N/A,N/A,0.24,12.8,5.42,Revenue +79.02% YoY | Revenue +39.76% QoQ | Profit +79.67% YoY | EBITDA Margin 79.91%,"HDFC MF, Abu Dhabi Investment, SBI Life buy Rs 258 crore stake in Shilpa Medicare as promoters pare holdings
 Announcement under Regulation 30 (LODR)-Press Release / Media Release
-Announcement under Regulation 30 (LODR)-Acquisition
-Strategic Partnership Agreement With M/S. Infineon Technologies AG
-Get multiple analysts' prediction on Carborundum Uni"
-2026-12-11,EDELWEISS.NS,EDELWEISS FIN SERV LTD,Financial Services,120.47,5.09,1.9,1.97,32.3,136.19,114.63,-11.54,0.68,113954086912,15.45,2021.66,8.29,59.69,192.62,57.6,50.0,N/A,N/A,N/A,N/A,N/A,3.16,13.23,1.76,Revenue +59.69% YoY | Profit +50.0% YoY | Profit +57.6% QoQ,No recent news
+Disclosures under Reg. 29(2) of SEBI (SAST) Regulations, 2011
+Unlock Stock Score, Analyst' Ratings & Recommendations
+Get multiple analysts' prediction on Shilpa Medicare"
+2026-12-14,PATANJALI.NS,PATANJALI FOODS LIMITED,Consumer Defensive,353.95,6.13,-11.41,5.44,28.7,429.44,333.5,-17.58,-1.66,385136033792,20.57,9967.35,1.5,,419.76,25.03,,509.52,5.11,N/A,N/A,N/A,0.22,14.66,5.42,Profit +25.03% QoQ,No recent news
+2026-12-14,NEULANDLAB.NS,NEULAND LAB LTD.,Healthcare,23110.0,5.12,4.01,2.49,78.4,23110.0,18865.0,0.0,0.94,296498724864,65.52,208.86,-22.35,-9.02,51.62,-65.04,-46.7,105.06,50.3,N/A,N/A,N/A,0.17,24.8,13.61,EBITDA Margin 50.3% | ROE 24.8%,No recent news
